@@ -46,13 +46,13 @@ Future work includes covariance-based modelling and portfolio optimisation.
 ## Screenshots
 
 ### Market Overview
-![Market Overview](images/market_overview.png)
+![Market Overview](images/01_market_overview.png)
 
 ### Risk vs Return
-![Risk vs Return](images/risk_return.png)
+![Risk vs Return](images/02_risk_vs_return.png)
 
 ### Correlation Heatmap
-![Correlation](images/correlation.png)
+![Correlation](images/03_correlation_heatmap.png)
 
 ### Portfolio Analytics
-![Portfolio](images/portfolio.png)
+![Portfolio](images/04_portfolio_analytics.png)
