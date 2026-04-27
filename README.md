@@ -38,10 +38,6 @@ This project adopts a quantitative perspective, focusing on:
 - `dashboard/` → Power BI file  
 - `images/` → dashboard snapshots
 
-## Dashboard Link(Live)
-
-Published the report from power bi desktop. It could be accessed using the following link: https://app.powerbi.com/view?r=eyJrIjoiODRlYWFkZGItMWM5MS00ZDdiLWJmNzctZTVmNmFjMmIyYjg5IiwidCI6ImUxNGU3M2ViLTUyNTEtNDM4OC04ZDY3LThmOWYyZTJkNWE0NiIsImMiOjEwfQ%3D%3D&embedImagePlaceholder=true&pageName=c13216356d69d0917c83
-
 ## Limitations
 
 Portfolio volatility is approximated and does not fully incorporate covariance between assets.  
@@ -60,3 +56,7 @@ Future work includes covariance-based modelling and portfolio optimisation.
 
 ### Portfolio Analytics
 ![Portfolio](images/04_portfolio_analytics.png)
+
+## Dashboard Link(Live)
+
+Published the report from power bi desktop. It could be accessed using the following link: https://app.powerbi.com/view?r=eyJrIjoiODRlYWFkZGItMWM5MS00ZDdiLWJmNzctZTVmNmFjMmIyYjg5IiwidCI6ImUxNGU3M2ViLTUyNTEtNDM4OC04ZDY3LThmOWYyZTJkNWE0NiIsImMiOjEwfQ%3D%3D&embedImagePlaceholder=true&pageName=c13216356d69d0917c83
