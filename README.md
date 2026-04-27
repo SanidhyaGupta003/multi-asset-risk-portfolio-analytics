@@ -36,7 +36,11 @@ This project adopts a quantitative perspective, focusing on:
 - `data/` → datasets used in analysis  
 - `notebooks/` → data collection and preprocessing  
 - `dashboard/` → Power BI file  
-- `images/` → dashboard snapshots  
+- `images/` → dashboard snapshots
+
+## Dashboard Link(Live)
+
+Published the report from power bi desktop. It could be accessed using the following link: https://app.powerbi.com/view?r=eyJrIjoiODRlYWFkZGItMWM5MS00ZDdiLWJmNzctZTVmNmFjMmIyYjg5IiwidCI6ImUxNGU3M2ViLTUyNTEtNDM4OC04ZDY3LThmOWYyZTJkNWE0NiIsImMiOjEwfQ%3D%3D&embedImagePlaceholder=true&pageName=c13216356d69d0917c83
 
 ## Limitations
 
